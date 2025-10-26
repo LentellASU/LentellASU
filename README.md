@@ -35,20 +35,20 @@ I’m a thoughtful front-end web developer with over 3 years of experience build
 
 ## 🚀 Featured Projects
 
+### 🧭 Veteran Resource Hub *(2024)*
+**Veteran career support platform** with training resources, job listings, and success stories.  
+- HTML5, CSS3, jQuery UI, Slick Carousel, LocalStorage API.  
+- Accordion content organization, job board API integration, and responsive design.  
+🔗 [View on GitHub](https://lentellasu.github.io/GIT418_FinalProject/)
+
+---
+
 ### 🪄 Legendary Spellbook *(2025)*
 **Fantasy-themed single-page application** inspired by RPG UI design.  
 - Built with React, CSS animations, and custom SVG assets.  
 - Magical orbs, lightning flashes, parchment backgrounds, and interactive UI components.  
 - Focused on performance and thematic polish.  
 🔗 [View on GitHub](https://lentellasu.github.io/Legendary-Spellbook/)
-
----
-
-### 🧭 Veteran Resource Hub *(2024)*
-**Veteran career support platform** with training resources, job listings, and success stories.  
-- HTML5, CSS3, jQuery UI, Slick Carousel, LocalStorage API.  
-- Accordion content organization, job board API integration, and responsive design.  
-🔗 [View on GitHub](https://lentellasu.github.io/GIT418_FinalProject/)
 
 ---
 
