@@ -1,4 +1,6 @@
-# 👋 Hi, I’m Brion Lentell
+<img width="166" height="147" alt="Lentell_BW_Identity_Mark_Favicon" src="https://github.com/user-attachments/assets/dc27ca33-90ac-47cb-9de9-65ebd8074c1e" />
+
+# Brion Lentell
 
 **Full Stack Web Developer | UX Explorer | Lifelong Learner**  
 📍 Based in Florida | ✉️ [brionlentell@gmail.com](mailto:brionlentell@gmail.com) | 🌐 [bristelen](http://bristelen.com) | 📞 (555) 555-0157
@@ -36,6 +38,8 @@ I’m a thoughtful front-end web developer with over 3 years of experience build
 ## 🚀 Featured Projects
 
 ### 🧭 Veteran Resource Hub *(2024)*
+<img width="800" height="600" alt="Veteran_hero" src="https://github.com/user-attachments/assets/038e9508-8bf4-4468-8020-19cc63933903" />
+
 **Veteran career support platform** with training resources, job listings, and success stories.  
 - HTML5, CSS3, jQuery UI, Slick Carousel, LocalStorage API.  
 - Accordion content organization, job board API integration, and responsive design.  
@@ -44,6 +48,8 @@ I’m a thoughtful front-end web developer with over 3 years of experience build
 ---
 
 ### 🪄 Legendary Spellbook *(2025)*
+<img width="800" height="600" alt="Spellbook_hero" src="https://github.com/user-attachments/assets/940c3ace-4470-4820-a24b-898480cec17b" />
+
 **Fantasy-themed single-page application** inspired by RPG UI design.  
 - Built with React, CSS animations, and custom SVG assets.  
 - Magical orbs, lightning flashes, parchment backgrounds, and interactive UI components.  
@@ -53,6 +59,8 @@ I’m a thoughtful front-end web developer with over 3 years of experience build
 ---
 
 ### ✈️ eDreams.net Redesign *(2025)*
+<img width="818" height="920" alt="Edreams_hero1" src="https://github.com/user-attachments/assets/a543f355-0b7b-4255-b5a4-6927ab2aaf11" />
+
 **UX/UI redesign of flight booking flow** to reduce cognitive load and increase usability.  
 - Sticky help button, embedded search, improved feedback indicators.  
 - Wireframed in Figma, user-tested with 3 participants.  
